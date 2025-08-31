@@ -1,0 +1,93 @@
+/*full web page*/
+body{
+    background-image: url(https://t4.ftcdn.net/jpg/09/27/94/25/360_F_927942540_BwvsR4YD6jftMa83x1cte33wDg7SY6bj.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/*header*/
+h2 {
+  text-align: center;
+  font-size:40px solid;
+  font-family: poppins;
+  background: linear-gradient(to bottom, orange, blue);
+  -webkit-background-clip: text; /* For Chrome, Safari */
+  background-clip: text;        
+  color: transparent;            
+}
+/*main content*/
+.card {
+      width: 300px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgb(12, 0, 246);
+      padding-bottom: 50px;
+      background-color: white;
+    }
+
+    .pic img {
+      width: 150px;        
+      height: 150px;       
+      border-radius: 50%;  
+      object-fit: cover;   /* crops neatly */
+      box-shadow: 0 4px 8px rgb(255, 34, 0);
+      
+    }
+.connect{
+
+font-weight: bold;
+color: blue;
+font-family: poppins;
+
+}
+.name
+{
+    font-size: medium;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 10px;
+    color:coral
+    
+}
+
+
+
+.desc{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 6px;
+    font-style: italic;
+}
+.role
+{
+    padding: 6px;
+    font-size: 10x;
+    font-family: 'Times New Roman', Times, serif;
+     font-style: italic;
+
+}
+
+
+
+/* social media icons */
+
+
+.socials {
+  margin-top: 15px;
+}
+
+.socials a {
+  margin: 0 10px;
+  font-size: 24px;         /* size of icons */
+  color: #333;             /* default color */
+  transition: color 0.3s;
+}
+
+.socials a:hover {
+  color: #1f02f9;          /* change color on hover */
+}
+
+
+
+
